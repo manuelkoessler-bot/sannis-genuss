@@ -1,0 +1,678 @@
+{
+ "_info": "Eine Quelle für 3D (stand.js), Grundriss (messebauer/bauen/grundriss.py) und masse.md. Meter. x -1,5 links … +1,5 rechts (Blick vom Gang), z -2 Standrückkante … +2 Gangkante. ry in Grad, 0 = Front zum Gang. Stand 19.12.2026",
+ "gemeinsam": {
+  "stand": {
+   "b": 3.0,
+   "t": 4.0
+  },
+  "wand": {
+   "system": "SEG-Textilspannrahmen, freistehend, nicht hinterleuchtet",
+   "tief": 0.04,
+   "luft": 0.03,
+   "h": 2.5,
+   "rueck": -1.52,
+   "vorn": 1.77
+  },
+  "saeule": {
+   "x": 0.24,
+   "hinten": 1.2,
+   "vorne": 0.6,
+   "tief": 0.43
+  },
+  "stele": {
+   "x": 0,
+   "z": 1.2,
+   "b": 0.4,
+   "h": 1.0,
+   "haube": {
+    "b": 0.32,
+    "h": 0.42
+   }
+  },
+  "wein": {
+   "b": 0.6,
+   "t": 0.65,
+   "h": 1.8
+  },
+  "theke": {
+   "b": 1.0,
+   "t": 0.4,
+   "h": 0.9
+  },
+  "hocker": {
+   "d": 0.45,
+   "h": 0.45
+  },
+  "tisch": {
+   "d": 0.4,
+   "h": 0.58
+  },
+  "strom": {
+   "x": 0.8,
+   "z": 1.03,
+   "quelle": "Hallenplan 1-267: Elektro-Bodenanschluss, etwa 230 cm von links, 97 cm von der Gangkante"
+  }
+ },
+ "v3": {
+  "name": "Variante A",
+  "titel": "V3",
+  "wein": {
+   "x": 0,
+   "z": -1.145,
+   "ry": 0
+  },
+  "theke": {
+   "x": 0.9,
+   "z": -1.3,
+   "ry": 0
+  },
+  "hocker": [
+   [
+    -0.72,
+    -0.4
+   ],
+   [
+    -0.76,
+    0.16
+   ],
+   [
+    0.72,
+    -0.4
+   ],
+   [
+    0.76,
+    0.16
+   ]
+  ],
+  "tische": [
+   [
+    -1.16,
+    -0.12
+   ],
+   [
+    1.16,
+    -0.12
+   ]
+  ],
+  "screen1": {
+   "x": -1.05,
+   "z": 2.06,
+   "b": 0.8,
+   "h": 1.5,
+   "unten": 0.55,
+   "dreh": 16,
+   "rand": 0.012
+  },
+  "seite": {
+   "z": 0.5,
+   "b": 0.7,
+   "h": 0.9,
+   "unten": 1.1,
+   "rand": 0.012,
+   "tief": 0.035
+  },
+  "rueckscreen": null,
+  "strahler": [
+   {
+    "name": "Spot Flasche",
+    "x": 0,
+    "y": 2.16,
+    "z": 1.93,
+    "auf": [
+     0,
+     1.14,
+     1.2
+    ],
+    "k": [
+     0.9945,
+     0.999,
+     0.025
+    ],
+    "c": [
+     44,
+     35,
+     24
+    ],
+    "ort": "Blende"
+   },
+   {
+    "name": "Downlight Lounge links",
+    "x": -0.92,
+    "y": 2.16,
+    "z": 1.93,
+    "auf": [
+     -0.95,
+     0.45,
+     -0.18
+    ],
+    "k": [
+     0.955,
+     0.985,
+     0.03
+    ],
+    "c": [
+     9.0,
+     7.3,
+     5.2
+    ],
+    "ort": "Blende"
+   },
+   {
+    "name": "Downlight Lounge rechts, Theke",
+    "x": 0.92,
+    "y": 2.16,
+    "z": 1.93,
+    "auf": [
+     0.92,
+     0.55,
+     -0.55
+    ],
+    "k": [
+     0.955,
+     0.985,
+     0.03
+    ],
+    "c": [
+     9.0,
+     7.3,
+     5.2
+    ],
+    "ort": "Blende"
+   },
+   {
+    "name": "Wandfluter links hinten",
+    "x": -1.08,
+    "y": 2.45,
+    "z": -0.8,
+    "auf": [
+     -1.43,
+     1.05,
+     -0.8
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger links"
+   },
+   {
+    "name": "Wandfluter links vorn",
+    "x": -1.08,
+    "y": 2.45,
+    "z": 1.1,
+    "auf": [
+     -1.43,
+     1.05,
+     1.1
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger links"
+   },
+   {
+    "name": "Wandfluter rechts hinten",
+    "x": 1.08,
+    "y": 2.45,
+    "z": -0.8,
+    "auf": [
+     1.43,
+     1.05,
+     -0.8
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger rechts"
+   },
+   {
+    "name": "Wandfluter rechts vorn",
+    "x": 1.08,
+    "y": 2.45,
+    "z": 1.1,
+    "auf": [
+     1.43,
+     1.05,
+     1.1
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger rechts"
+   },
+   {
+    "name": "Wandfluter Rückwand links",
+    "x": -0.95,
+    "y": 2.45,
+    "z": -1.17,
+    "auf": [
+     -0.95,
+     1.05,
+     -1.52
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger Rückwand"
+   },
+   {
+    "name": "Wandfluter Rückwand rechts",
+    "x": 0.95,
+    "y": 2.45,
+    "z": -1.17,
+    "auf": [
+     0.95,
+     1.05,
+     -1.52
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger Rückwand"
+   }
+  ],
+  "steckdosen": [
+   {
+    "name": "Weinkühler",
+    "x": 0.2,
+    "z": -1.5,
+    "h": 0.3,
+    "info": "eigener Stromkreis, an der Rückwand hinter dem Gerät"
+   },
+   {
+    "name": "Screen 1",
+    "x": -1.05,
+    "z": 1.92,
+    "h": 0.05,
+    "info": "Bodentank am Standfuß"
+   },
+   {
+    "name": "Screen L",
+    "x": -1.42,
+    "z": 0.5,
+    "h": 1.55,
+    "info": "hinter dem Screen, Kabel im Rahmen"
+   },
+   {
+    "name": "Screen R",
+    "x": 1.42,
+    "z": 0.5,
+    "h": 1.55,
+    "info": "hinter dem Screen, Kabel im Rahmen"
+   },
+   {
+    "name": "Licht",
+    "x": 0.0,
+    "z": 1.97,
+    "h": 2.2,
+    "info": "Zuleitung Blende und Ausleger über Rahmenoberkante"
+   }
+  ],
+  "menschen": {
+   "marco": {
+    "x": -0.58,
+    "z": 1.58,
+    "dreh": -20,
+    "gr": "team"
+   },
+   "schenk": {
+    "x": 0.98,
+    "z": -0.88,
+    "dreh": -75,
+    "gr": "team"
+   },
+   "gast2": {
+    "x": 0.52,
+    "z": -0.76,
+    "dreh": 105,
+    "gr": "besucher"
+   },
+   "h1": {
+    "x": -0.72,
+    "z": -0.4,
+    "dreh": 40,
+    "gr": "besucher",
+    "sitz": 0.45
+   }
+  }
+ },
+ "v3b": {
+  "name": "Variante B",
+  "titel": "V3 angepasst",
+  "wein": {
+   "x": -1.055,
+   "z": -1.19,
+   "ry": 90
+  },
+  "theke": {
+   "x": -1.21,
+   "z": -0.36,
+   "ry": 90
+  },
+  "hocker": [
+   [
+    1.08,
+    -1.12
+   ],
+   [
+    1.08,
+    -0.12
+   ],
+   [
+    0.66,
+    -0.62
+   ],
+   [
+    0.68,
+    0.42
+   ]
+  ],
+  "tische": [
+   [
+    1.16,
+    -0.62
+   ],
+   [
+    1.16,
+    0.38
+   ]
+  ],
+  "screen1": null,
+  "seite": null,
+  "rueckscreen": {
+   "x": 0,
+   "b": 0.685,
+   "h": 1.218,
+   "unten": 0.9,
+   "rand": 0.012,
+   "tief": 0.035,
+   "abstand": 0.03,
+   "zoll": 55
+  },
+  "strahler": [
+   {
+    "name": "Spot Flasche",
+    "x": 0,
+    "y": 2.16,
+    "z": 1.93,
+    "auf": [
+     0,
+     1.14,
+     1.2
+    ],
+    "k": [
+     0.9945,
+     0.999,
+     0.025
+    ],
+    "c": [
+     44,
+     35,
+     24
+    ],
+    "ort": "Blende"
+   },
+   {
+    "name": "Downlight Theke",
+    "x": -0.92,
+    "y": 2.16,
+    "z": 1.93,
+    "auf": [
+     -1.12,
+     0.9,
+     -0.4
+    ],
+    "k": [
+     0.955,
+     0.985,
+     0.03
+    ],
+    "c": [
+     9.0,
+     7.3,
+     5.2
+    ],
+    "ort": "Blende"
+   },
+   {
+    "name": "Downlight Lounge",
+    "x": 0.92,
+    "y": 2.16,
+    "z": 1.93,
+    "auf": [
+     0.95,
+     0.45,
+     -0.35
+    ],
+    "k": [
+     0.955,
+     0.985,
+     0.03
+    ],
+    "c": [
+     9.0,
+     7.3,
+     5.2
+    ],
+    "ort": "Blende"
+   },
+   {
+    "name": "Wandfluter links Theke",
+    "x": -1.08,
+    "y": 2.45,
+    "z": -0.35,
+    "auf": [
+     -1.43,
+     1.05,
+     -0.35
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger links"
+   },
+   {
+    "name": "Wandfluter links vorn",
+    "x": -1.08,
+    "y": 2.45,
+    "z": 1.1,
+    "auf": [
+     -1.43,
+     1.05,
+     1.1
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger links"
+   },
+   {
+    "name": "Wandfluter rechts hinten",
+    "x": 1.08,
+    "y": 2.45,
+    "z": -0.8,
+    "auf": [
+     1.43,
+     1.05,
+     -0.8
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger rechts"
+   },
+   {
+    "name": "Wandfluter rechts vorn",
+    "x": 1.08,
+    "y": 2.45,
+    "z": 1.1,
+    "auf": [
+     1.43,
+     1.05,
+     1.1
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger rechts"
+   },
+   {
+    "name": "Wandfluter Rückwand links",
+    "x": -1.12,
+    "y": 2.45,
+    "z": -1.17,
+    "auf": [
+     -1.12,
+     1.05,
+     -1.52
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger Rückwand"
+   },
+   {
+    "name": "Wandfluter Rückwand rechts",
+    "x": 1.12,
+    "y": 2.45,
+    "z": -1.17,
+    "auf": [
+     1.12,
+     1.05,
+     -1.52
+    ],
+    "k": [
+     0.8,
+     0.93,
+     0.04
+    ],
+    "c": [
+     6.5,
+     5.3,
+     3.8
+    ],
+    "ort": "Ausleger Rückwand"
+   }
+  ],
+  "steckdosen": [
+   {
+    "name": "Weinkühler",
+    "x": -1.42,
+    "z": -1.35,
+    "h": 0.3,
+    "info": "eigener Stromkreis, an der linken Wand hinter dem Gerät"
+   },
+   {
+    "name": "Screen Rückwand",
+    "x": 0.0,
+    "z": -1.5,
+    "h": 1.3,
+    "info": "hinter dem Screen, Kabel im Rahmen"
+   },
+   {
+    "name": "Licht",
+    "x": 0.0,
+    "z": 1.97,
+    "h": 2.2,
+    "info": "Zuleitung Blende und Ausleger über Rahmenoberkante"
+   }
+  ],
+  "menschen": {
+   "marco": {
+    "x": -0.58,
+    "z": 1.58,
+    "dreh": -20,
+    "gr": "team"
+   },
+   "schenk": {
+    "x": -0.8,
+    "z": -0.32,
+    "dreh": 20,
+    "gr": "team"
+   },
+   "h1": {
+    "x": 0.66,
+    "z": -0.62,
+    "dreh": -30,
+    "gr": "besucher",
+    "sitz": 0.45
+   }
+  }
+ }
+}
